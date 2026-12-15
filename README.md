@@ -2,7 +2,7 @@
 
 Created a basic repo with a .gitignore that excludes everything VIM, .env and .vagrant, also adding the reflections.md to filled out later.
 
-(TODO IMAGE)
+![description](https://github.com/Seb-nik/fileshare_corpIT/blob/main/assets/readme1.png)
 
 ## Exercise 1
 
@@ -13,7 +13,7 @@ Setup nfs and create a shared file on the server srv/nfs/share that is owned by 
 Lastly, mount the shared file in mnt/share and make sure that changes inside this folder from any device is shared by making/editing/deleting a few files on the machines.
 
 
-(TODO IMAGE)
+![description](https://github.com/Seb-nik/fileshare_corpIT/blob/main/assets/readme2.png)
 
 
 ## Exercise 2
@@ -26,4 +26,4 @@ Lastly make sure that there are 3 vms with different names, same local subnet an
 
 Successfully SSH in to all of them and have them ping eachother.
 
-(TODO IMAGE)
+![description](https://github.com/Seb-nik/fileshare_corpIT/blob/main/assets/readme3.png)
